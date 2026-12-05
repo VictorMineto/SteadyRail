@@ -1,10 +1,10 @@
-# SteadyRail · Video stabilization on CPU
+# SteadyRail : Video stabilization on CPU
 
 An offline video stabilizer that estimates camera motion from tracked corners and smooths the camera path while preserving a deliberate pan.
 
 ![Synchronized animation of a train crossing a lakeside station. The left view shakes; the right view keeps the station steadier.](assets/comparison.gif)
 
-Watch the station roof as the train passes. Both panels show the same instant at the same magnification. The left panel uses the output crop for a fair comparison. The animation plays at 12 fps; the pipeline processes all 24 frames per second of source footage offline.
+Watch the station roof as the train passes. Both panels show the same instant at the same magnification. The left panel uses the output crop for a fair comparison. The animation plays at 12 fps. The pipeline processes all 24 frames per second of source footage offline.
 
 ### How much shake does it remove?
 

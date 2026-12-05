@@ -1,0 +1,26 @@
+{
+  "station": {
+    "frames": 108,
+    "fps": 24.0,
+    "rejected_pairs": 0,
+    "retained_area": 0.8073529411764706,
+    "crop_margins": [
+      24,
+      14
+    ],
+    "input_rmse_px": 7.185804773473558,
+    "output_rmse_px": 3.338518238821981
+  },
+  "foreground": {
+    "frames": 108,
+    "fps": 24.0,
+    "rejected_pairs": 0,
+    "retained_area": 0.8073529411764706,
+    "crop_margins": [
+      24,
+      14
+    ],
+    "input_rmse_px": 7.185804773473558,
+    "output_rmse_px": 8.392020074743337
+  }
+}
